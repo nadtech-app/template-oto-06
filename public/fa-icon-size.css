@@ -1,0 +1,18 @@
+/* Generated: carries theme svg sizing/colour over to Font Awesome <i> icons. */
+.contact-item .contact-icon i[class*="fa-"]{color:var(--main-color);line-height:1}
+.promotion-section .promotion-section-content .date i[class*="fa-"]{color:var(--main-color);line-height:1}
+.fbt-container .fbt-summary .fbt-product-and-noti span i[class*="fa-"]{color:var(--main-color);line-height:1}
+.wolf-header .wolf-bottom-header-content .second-nav .nav-second-root.nav-has-sub-menu .wolf-mega-content .mega-menu-feature-product .mega-menu-feature-product-list .wolf-mega-menu-product-item .product-card-info .product-rating .wolf-proudct-rating-star i[class*="fa-"]{color:var(--main-color);line-height:1}
+.footer-header .item-policy-footer .footer-icon-policy i[class*="fa-"]{color:var(--footer-hover-color);line-height:1}
+.wolf-footer .wolf-footer-information .footer-information i[class*="fa-"]{font-size:20px;color:var(--footer-hover-color);line-height:1}
+.wolf-product-item-card.product-card-fluent .product-rating .wolf-proudct-rating-star i[class*="fa-"]{color:var(--main-color);line-height:1}
+@media (min-width: 992px){#popup-cart-mobile .modal-content .noti-cart-count:hover i[class*="fa-"]{color:var(--second-color) !important;line-height:1}}
+.popup-NAD .content .close-popup-NAD i[class*="fa-"]{font-size:15px;line-height:1}
+.main-widget .main-icon i[class*="fa-"]{font-size:20px;color:#fff;line-height:1}
+.main-widget .ser-icon .item i[class*="fa-"]{font-size:25px;color:var(--popup-color);line-height:1}
+.main-widget .def-content .item>a .img i[class*="fa-"]{font-size:20px;line-height:1}
+.main-widget .close-icon i[class*="fa-"]{font-size:25px;line-height:1}
+.main-widget .item i[class*="fa-"]{color:var(--popup-color);line-height:1}
+.def-content .item i[class*="fa-"]{color:#fff;line-height:1}
+.wolf-process-section .process-icon-wrapper i[class*="fa-"]{color:#222;line-height:1}
+.wolf-pricing-section .pricing-features li i[class*="fa-"]{font-size:16px;color:var(--main-color);line-height:1}
